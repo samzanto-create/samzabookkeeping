@@ -1,0 +1,33 @@
+{
+  "name": "Samza Bookkeeping",
+  "description": "Solo bookkeeping practice (QuickBooks Online ProAdvisor) in the Twin Cities, MN serving small businesses nationwide. Static, read-only information about plans, prices and services.",
+  "url": "https://samzabookkeeping.com/",
+  "provider": {
+    "organization": "Samza Bookkeeping",
+    "url": "https://samzabookkeeping.com/"
+  },
+  "version": "1.0.0",
+  "documentationUrl": "https://samzabookkeeping.com/llms.txt",
+  "openapi": "https://samzabookkeeping.com/openapi.json",
+  "capabilities": {
+    "live_agent": false,
+    "note": "Static information endpoint only; no live agent. Book via Calendly or the contact form."
+  },
+  "skills": [
+    {
+      "id": "plans",
+      "name": "Plans and prices",
+      "description": "Starter from $300/month, Full service from $600/month, catch-up quoted per project",
+      "endpoint": "https://samzabookkeeping.com/api/plans.json"
+    },
+    {
+      "id": "services",
+      "name": "Services",
+      "endpoint": "https://samzabookkeeping.com/api/services.json"
+    }
+  ],
+  "actions": {
+    "book_a_call": "https://calendly.com/samzabookkeeping-info/bookkeeping-discovery-call",
+    "contact_form": "https://samzabookkeeping.com/contact.html"
+  }
+}

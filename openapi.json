@@ -1,0 +1,51 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Samza Bookkeeping public information",
+    "version": "1.0.0",
+    "description": "Read-only static JSON describing Samza Bookkeeping plans, prices and services. To book, use the Calendly link or contact form returned in each response."
+  },
+  "servers": [
+    {
+      "url": "https://samzabookkeeping.com"
+    }
+  ],
+  "paths": {
+    "/api/plans.json": {
+      "get": {
+        "operationId": "getPlans",
+        "summary": "Plans and starting prices",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/services.json": {
+      "get": {
+        "operationId": "getServices",
+        "summary": "Services offered",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

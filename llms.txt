@@ -1,0 +1,20 @@
+# Samza Bookkeeping
+
+> Solo bookkeeping practice run by Sam, a QuickBooks Online ProAdvisor based in the Twin Cities (Minneapolis-Saint Paul), MN. Serves small businesses nationwide, remotely or in person, with a focus on catch-up and cleanup bookkeeping. Plans start at $300/month (Starter) and $600/month (Full service); catch-up and cleanup is quoted per project.
+
+## Key pages
+- [Pricing](https://samzabookkeeping.com/pricing.html): Starter from $300/month, Full service from $600/month, catch-up custom quote
+- [Services](https://samzabookkeeping.com/services.html): full-service bookkeeping, financial reporting, catch-up and cleanup, tax-ready support, software setup
+- [About](https://samzabookkeeping.com/about.html): background and how I work (one-on-one, no hand-offs)
+- [Contact](https://samzabookkeeping.com/contact.html): contact form
+- [Book a free discovery call](https://calendly.com/samzabookkeeping-info/bookkeeping-discovery-call)
+
+## Common buyer questions
+- [How much does monthly bookkeeping cost for a small business?](https://samzabookkeeping.com/monthly-bookkeeping-cost-small-business.html)
+- [Bookkeeping cleanup guide](https://samzabookkeeping.com/blog-bookkeeping-cleanup-guide.html)
+
+## Machine-readable
+- [OpenAPI description](https://samzabookkeeping.com/openapi.json)
+- [Plans and prices (JSON)](https://samzabookkeeping.com/api/plans.json)
+- [Services (JSON)](https://samzabookkeeping.com/api/services.json)
+- [Agent card](https://samzabookkeeping.com/.well-known/agent-card.json)
