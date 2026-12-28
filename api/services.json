@@ -1,0 +1,38 @@
+{
+  "business": "Samza Bookkeeping",
+  "owner": "Sam",
+  "website": "https://samzabookkeeping.com/",
+  "service_area": "Twin Cities (Minneapolis-Saint Paul), MN; clients served nationwide, remote or in person",
+  "credentials": "QuickBooks Online ProAdvisor",
+  "book_a_call": "https://calendly.com/samzabookkeeping-info/bookkeeping-discovery-call",
+  "contact_form": "https://samzabookkeeping.com/contact.html",
+  "currency": "USD",
+  "services": [
+    {
+      "id": "full-service-bookkeeping",
+      "name": "Full-service bookkeeping",
+      "page": "https://samzabookkeeping.com/services.html"
+    },
+    {
+      "id": "financial-reporting",
+      "name": "Financial reporting",
+      "page": "https://samzabookkeeping.com/services.html"
+    },
+    {
+      "id": "catch-up-cleanup",
+      "name": "Catch-up and cleanup",
+      "page": "https://samzabookkeeping.com/services.html"
+    },
+    {
+      "id": "tax-ready-support",
+      "name": "Tax-ready support",
+      "page": "https://samzabookkeeping.com/services.html"
+    },
+    {
+      "id": "software-setup",
+      "name": "Software setup (QuickBooks Online and connected tools)",
+      "page": "https://samzabookkeeping.com/services.html"
+    }
+  ],
+  "pricing_page": "https://samzabookkeeping.com/pricing.html"
+}
